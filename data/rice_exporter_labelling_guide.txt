@@ -1,0 +1,29 @@
+RICE EXPORTER MESSAGE CLASSIFICATION — LABELLING GUIDE
+Version: 1.0
+Dataset type: Synthetic practice dataset. These are not real customer messages and were not copied verbatim from websites.
+
+CSV columns:
+- text: one short business message or support-ticket-style message
+- label: one primary category
+
+Categories and rules:
+1. Shipment_Delay — shipment, cargo, vessel, dispatch, arrival ETA, delivery timing or freight delay.
+2. Payment_Issue — unpaid/late/mismatched transfer, invoice settlement, remittance, bank fee, LC payment or reconciliation.
+3. Rice_Quality — moisture, broken grains, grain length, foreign matter, smell, damaged packaging or quality inspection.
+4. Export_Documentation — certificate of origin, commercial invoice, packing list, bill of lading, customs declaration, permits or document corrections.
+5. Order_Inquiry — price quotation, available grades, stock, samples, minimum order quantity, packaging, lead time or discount questions.
+
+Manual-review rules:
+- Label the main intent, not incidental words.
+- Each record has exactly one label.
+- Review every row before treating labels as gold-standard data.
+- Check exact and near-duplicates before train/validation/test splitting.
+- Because these messages are template-generated, do not claim the dataset represents real-world customer language.
+
+Public terminology references consulted (not copied as message text):
+- ISO rice specification: https://www.iso.org/obp/ui?_escaped_fragment_=iso%3Astd%3A7301%3Aed-4%3Av1%3Aen
+- Trade Development Authority of Pakistan export FAQs: https://tdap.gov.pk/frequently-asked-questions/
+- USDA grain/rice inspection services: https://www.ams.usda.gov/services/grain-rice-pulse-inspection-services
+- UK guidance on classifying rice for import/export: https://www.gov.uk/guidance/classifying-rice
+
+Important limitation: the dataset is synthetic and category-balanced by construction. Its evaluation results will not, by themselves, prove performance on real exporter messages.

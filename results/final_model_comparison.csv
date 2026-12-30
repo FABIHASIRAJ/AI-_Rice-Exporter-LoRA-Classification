@@ -1,0 +1,6 @@
+Metric,Zero-Shot Baseline,LoRA (learning rate 2e-4)
+Accuracy,0.34,1.0
+Macro-F1,0.3365,1.0
+Total Inference Time (seconds),31.64,64.54
+Average Inference Time (seconds/message),0.21093333333333333,0.4302666666666667
+Training Time (seconds),0.0,109.57

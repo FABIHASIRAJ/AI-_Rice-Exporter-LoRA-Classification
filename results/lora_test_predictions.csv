@@ -1,0 +1,151 @@
+text,label,predicted_label,correct
+"Could you check why the shipment inspection contains foreign particles in a few bags according to the buyer's inspection note, and the case needs follow-up. We should resolve this before the next dispatch.",Rice_Quality,Rice_Quality,True
+The order shipment is still waiting at the port before the contract delivery deadline. Please provide the relevant details.,Shipment_Delay,Shipment_Delay,True
+Ticket update: the buyer's purchasing manager wants to know which rice grades are available and sales should prepare a reply; we need a clear response for the customer.,Order_Inquiry,Order_Inquiry,True
+The balance amount shows an unexpected bank fee and accounts needs proof of transfer. Kindly review and respond.,Payment_Issue,Payment_Issue,True
+The shipment inspection has inconsistent grain length and the buyer has requested corrective action. Please advise on the next action.,Rice_Quality,Rice_Quality,True
+The customs declaration is waiting for customs approval and the clearing agent has asked for a revision. Kindly review and respond.,Export_Documentation,Export_Documentation,True
+Could you check why the bill of lading does not match the packing list and the clearing agent has asked for a revision. Please investigate and report back.,Export_Documentation,Export_Documentation,True
+A repeat buyer needs the current price per metric ton before making a purchase decision. Please provide the relevant details.,Order_Inquiry,Order_Inquiry,True
+The customer reports that the vessel carrying our rice has been delayed so please share the tracking update. We need a clear response for the customer.,Shipment_Delay,Shipment_Delay,True
+The sample shipment is delayed by customs clearance timing so please share the tracking update. Kindly confirm the status today.,Shipment_Delay,Shipment_Delay,True
+Ticket update: our export invoice needs reconciliation before dispatch so please check with the bank; please update the case record.,Payment_Issue,Payment_Issue,True
+Our team confirmed that the phytosanitary certificate requires an updated consignee address for the current export order. Please investigate and report back.,Export_Documentation,Export_Documentation,True
+Ticket update: the commercial invoice is missing the exporter signature and we should avoid submitting duplicates; please investigate and report back.,Export_Documentation,Export_Documentation,True
+The customer service log notes that a wholesale customer asked about bulk order discounts and the team should record the inquiry. Kindly review and respond.,Order_Inquiry,Order_Inquiry,True
+Could you check why our importer is requesting a sample before confirming an order for delivery to the UAE. Kindly confirm the status today.,Order_Inquiry,Order_Inquiry,True
+"The operations team says the transfer for the rice order does not match the invoice total so please verify the remittance advice, and the case needs follow-up. The account manager is waiting for confirmation.",Payment_Issue,Payment_Issue,True
+The operations team says the export consignment has been delayed so please share the tracking update. Please update the case record.,Shipment_Delay,Shipment_Delay,True
+The bank remittance has not reached our account and the buyer says it was sent yesterday. We need a clear response for the customer.,Payment_Issue,Payment_Issue,True
+Ticket update: the buyer's sample has an unusual smell during inspection according to the buyer's inspection note; kindly review and respond.,Rice_Quality,Rice_Quality,True
+Kindly investigate whether the outstanding amount appears to have been deducted twice against invoice RE-204. Please share an accurate update.,Payment_Issue,Payment_Issue,True
+The account manager reports that the vessel carrying our rice missed the planned dispatch date and the freight forwarder has not replied. Please update the case record.,Shipment_Delay,Shipment_Delay,True
+The customer reports that the sample shipment has not been loaded onto the vessel so please share the tracking update. The account manager is waiting for confirmation.,Shipment_Delay,Shipment_Delay,True
+The sample shipment is still waiting at the port and our customer is asking for an explanation. Kindly review and respond.,Shipment_Delay,Shipment_Delay,True
+Please review this case: the transfer for the rice order has not reached our account for the latest basmati rice order. Please investigate and report back.,Payment_Issue,Payment_Issue,True
+"The buyer has informed us that a new buyer is asking about the minimum order quantity for delivery to the UAE, and the case needs follow-up. Please investigate and report back.",Order_Inquiry,Order_Inquiry,True
+The customer reports that the rice quality report contains more broken grains than specified according to the buyer's inspection note. Please provide the relevant details.,Rice_Quality,Rice_Quality,True
+The bank remittance was delayed by the correspondent bank before we release the shipment. Please investigate and report back.,Payment_Issue,Payment_Issue,True
+"Please review this case: the certificate of origin is waiting for customs approval and we should avoid submitting duplicates, and the case needs follow-up. The account manager is waiting for confirmation.",Export_Documentation,Export_Documentation,True
+Ticket update: the rice shipment is expected later than the agreed date and the warehouse team needs to plan unloading; please advise on the next action.,Shipment_Delay,Shipment_Delay,True
+"The customer service log notes that the export consignment is expected later than the agreed date because the vessel schedule changed, and the case needs follow-up. Kindly confirm the status today.",Shipment_Delay,Shipment_Delay,True
+"The account manager reports that our cargo is delayed by customs clearance timing because the vessel schedule changed, and the case needs follow-up. Please investigate and report back.",Shipment_Delay,Shipment_Delay,True
+The customs declaration has an incorrect invoice number against reference EX-108. Kindly review and respond.,Export_Documentation,Export_Documentation,True
+Kindly investigate whether the phytosanitary certificate shows the wrong net weight before the shipment can be cleared. Please update the case record.,Export_Documentation,Export_Documentation,True
+The rice moisture reading has a higher moisture level than agreed according to the buyer's inspection note. Please update the case record.,Rice_Quality,Rice_Quality,True
+Ticket update: the buyer's purchasing manager is requesting a sample before confirming an order for delivery to the UAE; we should resolve this before the next dispatch.,Order_Inquiry,Order_Inquiry,True
+The sales team asked whether a trial shipment is possible so please confirm stock availability. Please share an accurate update.,Order_Inquiry,Order_Inquiry,True
+The latest message says the customs declaration is missing the exporter signature and we should avoid submitting duplicates. Please share an accurate update.,Export_Documentation,Export_Documentation,True
+The fumigation certificate has a spelling mismatch in the buyer's name so please check the latest version. Please update the case record.,Export_Documentation,Export_Documentation,True
+"Following today's review, the rice moisture reading has an unusual smell during inspection and quality control should review it. Please provide the relevant details.",Rice_Quality,Rice_Quality,True
+The shipping documents shows the wrong net weight against reference EX-108. Please advise on the next action.,Export_Documentation,Export_Documentation,True
+"The latest message says the latest rice batch has an unusual smell during inspection so please share the lab report, and the case needs follow-up. Please advise on the next action.",Rice_Quality,Rice_Quality,True
+The customer payment is still pending before we release the shipment. The account manager is waiting for confirmation.,Payment_Issue,Payment_Issue,True
+"Following today's review, the customer in Dubai asked about bulk order discounts so please confirm stock availability. Please provide the relevant details.",Order_Inquiry,Order_Inquiry,True
+Kindly investigate whether the milled rice has inconsistent grain length and the warehouse team needs instructions. The account manager is waiting for confirmation.,Rice_Quality,Rice_Quality,True
+The customer payment is still pending so please verify the remittance advice. We need a clear response for the customer.,Payment_Issue,Payment_Issue,True
+Our export desk needs help: the container is held up because of a shipping schedule change and the freight forwarder has not replied. We need a clear response for the customer.,Shipment_Delay,Shipment_Delay,True
+A new buyer asked whether a trial shipment is possible with the requested specifications included. Please provide the relevant details.,Order_Inquiry,Order_Inquiry,True
+Kindly investigate whether the 25-ton rice consignment missed the planned dispatch date and the freight forwarder has not replied. The account manager is waiting for confirmation.,Shipment_Delay,Shipment_Delay,True
+The procurement team needs the estimated lead time for a new order and sales should prepare a reply. The account manager is waiting for confirmation.,Order_Inquiry,Order_Inquiry,True
+The operations team says our importer is comparing 1121 and 1509 basmati options so please share the current product list. Please provide the relevant details.,Order_Inquiry,Order_Inquiry,True
+"Please note that the packing list shows the wrong net weight and the clearing agent has asked for a revision, and the case needs follow-up. Please provide the relevant details.",Export_Documentation,Export_Documentation,True
+The latest rice batch failed the buyer's quality check so please share the lab report. Please provide the relevant details.,Rice_Quality,Rice_Quality,True
+Ticket update: the customs declaration is waiting for customs approval against reference EX-108; we should resolve this before the next dispatch.,Export_Documentation,Export_Documentation,True
+Ticket update: the certificate of origin does not match the packing list and the clearing agent has asked for a revision; please advise on the next action.,Export_Documentation,Export_Documentation,True
+A new support ticket says the procurement team is asking about the minimum order quantity and needs the quote by tomorrow. Please advise on the next action.,Order_Inquiry,Order_Inquiry,True
+"Could you check why the export consignment has not been loaded onto the vessel because the vessel schedule changed, and the case needs follow-up. Kindly confirm the status today.",Shipment_Delay,Shipment_Delay,True
+Ticket update: the commercial invoice requires an updated consignee address for the current export order; please update the case record.,Export_Documentation,Export_Documentation,True
+A new support ticket says the transfer for the rice order shows an unexpected bank fee before we release the shipment. Kindly confirm the status today.,Payment_Issue,Payment_Issue,True
+"The customer service log notes that the advance transfer has not been confirmed by the bank and we need a payment status update, and the case needs follow-up. Please update the case record.",Payment_Issue,Payment_Issue,True
+A potential distributor wants the available packaging sizes and the team should record the inquiry. The account manager is waiting for confirmation.,Order_Inquiry,Order_Inquiry,True
+Ticket update: the rice bags needs another quality inspection for batch RB-17; kindly confirm the status today.,Rice_Quality,Rice_Quality,True
+The outstanding amount was delayed by the correspondent bank and the buyer says it was sent yesterday. Kindly confirm the status today.,Payment_Issue,Payment_Issue,True
+The procurement team needs the estimated lead time for a new order for delivery to the UAE. We should resolve this before the next dispatch.,Order_Inquiry,Order_Inquiry,True
+Ticket update: the buyer's sample failed the buyer's quality check so please share the lab report; please share an accurate update.,Rice_Quality,Rice_Quality,True
+Please review this case: our export invoice has not reached our account so please check with the bank. Please investigate and report back.,Payment_Issue,Payment_Issue,True
+"Please review this case: our cargo is delayed by customs clearance timing and the buyer needs an updated ETA, and the case needs follow-up. The account manager is waiting for confirmation.",Shipment_Delay,Shipment_Delay,True
+"We received a note that the buyer's payment does not match the invoice total before the month-end reconciliation, and the case needs follow-up. We need a clear response for the customer.",Payment_Issue,Payment_Issue,True
+The importer contacted us because the advance transfer has not been confirmed by the bank and the buyer says it was sent yesterday. We need a clear response for the customer.,Payment_Issue,Payment_Issue,True
+Please note that the customer in Dubai wants a quotation for 25 tons of basmati rice and needs the quote by tomorrow. Please advise on the next action.,Order_Inquiry,Order_Inquiry,True
+"Please note that the letter of credit payment shows an unexpected bank fee before the month-end reconciliation, and the case needs follow-up. Please investigate and report back.",Payment_Issue,Payment_Issue,True
+The importer contacted us because the 1121 basmati consignment does not match the approved sample before the next container is packed. Kindly confirm the status today.,Rice_Quality,Rice_Quality,True
+"The account manager reports that the port dispatch is expected later than the agreed date and our customer is asking for an explanation, and the case needs follow-up. Please advise on the next action.",Shipment_Delay,Shipment_Delay,True
+"Please review this case: the bank remittance has not reached our account and accounts needs proof of transfer, and the case needs follow-up. Please investigate and report back.",Payment_Issue,Payment_Issue,True
+The packing list needs verification before submission and the buyer needs a signed copy. Please update the case record.,Export_Documentation,Export_Documentation,True
+A potential distributor asked about bulk order discounts so please confirm stock availability. The account manager is waiting for confirmation.,Order_Inquiry,Order_Inquiry,True
+"The customer service log notes that the broken grain percentage has inconsistent grain length and quality control should review it, and the case needs follow-up. We need a clear response for the customer.",Rice_Quality,Rice_Quality,True
+Our export invoice shows an unexpected bank fee and accounts needs proof of transfer. We should resolve this before the next dispatch.,Payment_Issue,Payment_Issue,True
+A new support ticket says the sample shipment has not arrived on schedule because the vessel schedule changed. Please advise on the next action.,Shipment_Delay,Shipment_Delay,True
+The transfer for the rice order was delayed by the correspondent bank and accounts needs proof of transfer. We need a clear response for the customer.,Payment_Issue,Payment_Issue,True
+Ticket update: the fumigation certificate has an incorrect invoice number and we should avoid submitting duplicates; we need a clear response for the customer.,Export_Documentation,Export_Documentation,True
+Ticket update: the sample shipment has a revised arrival date because the vessel schedule changed; please advise on the next action.,Shipment_Delay,Shipment_Delay,True
+"This morning we learned that the port dispatch missed the planned dispatch date and our customer is asking for an explanation, and the case needs follow-up. Please share an accurate update.",Shipment_Delay,Shipment_Delay,True
+Ticket update: the shipping documents needs a corrected HS code against reference EX-108; please investigate and report back.,Export_Documentation,Export_Documentation,True
+The buyer has informed us that the certificate of origin shows the wrong net weight before the vessel cutoff time. We should resolve this before the next dispatch.,Export_Documentation,Export_Documentation,True
+The bank remittance has not been confirmed by the bank and we need a payment status update. Please investigate and report back.,Payment_Issue,Payment_Issue,True
+Ticket update: the buyer's sample needs another quality inspection and the buyer has requested corrective action; please provide the relevant details.,Rice_Quality,Rice_Quality,True
+The rice quality report shows signs of damaged packaging before the next container is packed. Kindly review and respond.,Rice_Quality,Rice_Quality,True
+Ticket update: the procurement team asked whether a trial shipment is possible and sales should prepare a reply; kindly confirm the status today.,Order_Inquiry,Order_Inquiry,True
+Our export desk needs help: the basmati rice sample has an unusual smell during inspection before the next container is packed. We need a clear response for the customer.,Rice_Quality,Rice_Quality,True
+"We need an update because the customs declaration is waiting for customs approval so please confirm who will update it, and the case needs follow-up. We need a clear response for the customer.",Export_Documentation,Export_Documentation,True
+This morning we learned that the port dispatch is still waiting at the port before the contract delivery deadline. The account manager is waiting for confirmation.,Shipment_Delay,Shipment_Delay,True
+A new buyer wants the available packaging sizes with the requested specifications included. Please update the case record.,Order_Inquiry,Order_Inquiry,True
+"Our export desk needs help: the sample shipment is still waiting at the port and the freight forwarder has not replied, and the case needs follow-up. Please investigate and report back.",Shipment_Delay,Shipment_Delay,True
+Our export invoice is still pending and the buyer says it was sent yesterday. Please investigate and report back.,Payment_Issue,Payment_Issue,True
+A retailer placing a bulk order wants a quotation for 25 tons of basmati rice for the next export cycle. Kindly confirm the status today.,Order_Inquiry,Order_Inquiry,True
+The buyer's sample has a higher moisture level than agreed so please arrange a retained sample check. Please advise on the next action.,Rice_Quality,Rice_Quality,True
+The buyer's payment was delayed by the correspondent bank for the latest basmati rice order. Kindly review and respond.,Payment_Issue,Payment_Issue,True
+Ticket update: the advance transfer does not match the invoice total for the latest basmati rice order; kindly review and respond.,Payment_Issue,Payment_Issue,True
+"We received a note that the broken grain percentage has a color difference from the sample and quality control should review it, and the case needs follow-up. Kindly confirm the status today.",Rice_Quality,Rice_Quality,True
+"Please review this case: a potential distributor needs the estimated lead time for a new order before making a purchase decision, and the case needs follow-up. Please update the case record.",Order_Inquiry,Order_Inquiry,True
+A wholesale customer wants a quotation for 25 tons of basmati rice so please confirm stock availability. We need a clear response for the customer.,Order_Inquiry,Order_Inquiry,True
+The invoice settlement has not been confirmed by the bank and accounts needs proof of transfer. Please share an accurate update.,Payment_Issue,Payment_Issue,True
+"Our team confirmed that the buyer's sample has a higher moisture level than agreed before the next container is packed, and the case needs follow-up. Please provide the relevant details.",Rice_Quality,Rice_Quality,True
+Ticket update: the port dispatch has been delayed and our customer is asking for an explanation; please update the case record.,Shipment_Delay,Shipment_Delay,True
+Ticket update: the sales team wants a quotation for 25 tons of basmati rice and the team should record the inquiry; please provide the relevant details.,Order_Inquiry,Order_Inquiry,True
+Ticket update: a retailer placing a bulk order wants to know which rice grades are available for the next export cycle; we should resolve this before the next dispatch.,Order_Inquiry,Order_Inquiry,True
+"A new support ticket says the export permit does not match the packing list before the shipment can be cleared, and the case needs follow-up. Please update the case record.",Export_Documentation,Export_Documentation,True
+Ticket update: the buyer's sample has a higher moisture level than agreed before we issue the final packing list; kindly confirm the status today.,Rice_Quality,Rice_Quality,True
+Ticket update: the customer payment appears to have been deducted twice for the latest basmati rice order; please share an accurate update.,Payment_Issue,Payment_Issue,True
+Could you check why the buyer's sample has an unusual smell during inspection for batch RB-17. Please investigate and report back.,Rice_Quality,Rice_Quality,True
+A retailer placing a bulk order is requesting a sample before confirming an order for the next export cycle. Kindly review and respond.,Order_Inquiry,Order_Inquiry,True
+The customer reports that the broken grain percentage does not match the approved sample before we issue the final packing list. Kindly review and respond.,Rice_Quality,Rice_Quality,True
+The rice consignment paperwork needs verification before submission and we should avoid submitting duplicates. Please share an accurate update.,Export_Documentation,Export_Documentation,True
+Ticket update: the advance transfer is still pending and accounts needs proof of transfer; please provide the relevant details.,Payment_Issue,Payment_Issue,True
+The fumigation certificate shows the wrong net weight before the shipment can be cleared. The account manager is waiting for confirmation.,Export_Documentation,Export_Documentation,True
+The export consignment missed the planned dispatch date and our customer is asking for an explanation. Please provide the relevant details.,Shipment_Delay,Shipment_Delay,True
+The rice consignment paperwork has a spelling mismatch in the buyer's name and the clearing agent has asked for a revision. Kindly review and respond.,Export_Documentation,Export_Documentation,True
+Ticket update: the buyer's sample has inconsistent grain length so please arrange a retained sample check; please provide the relevant details.,Rice_Quality,Rice_Quality,True
+"For this order, the container is expected later than the agreed date before the contract delivery deadline, and the case needs follow-up. The account manager is waiting for confirmation.",Shipment_Delay,Shipment_Delay,True
+"Our team confirmed that the 1121 basmati consignment shows signs of damaged packaging according to the buyer's inspection note, and the case needs follow-up. Please share an accurate update.",Rice_Quality,Rice_Quality,True
+Ticket update: the certificate of origin needs verification before submission before documents are sent to the importer; the account manager is waiting for confirmation.,Export_Documentation,Export_Documentation,True
+The rice moisture reading has a color difference from the sample and the buyer has requested corrective action. The account manager is waiting for confirmation.,Rice_Quality,Rice_Quality,True
+"For this order, a new buyer is comparing 1121 and 1509 basmati options before making a purchase decision, and the case needs follow-up. Please update the case record.",Order_Inquiry,Order_Inquiry,True
+This morning we learned that the commercial invoice has a spelling mismatch in the buyer's name against reference EX-108. Kindly review and respond.,Export_Documentation,Export_Documentation,True
+The vessel carrying our rice has a revised arrival date and the warehouse team needs to plan unloading. Kindly review and respond.,Shipment_Delay,Shipment_Delay,True
+"The buyer has informed us that the export consignment is held up because of a shipping schedule change and the warehouse team needs to plan unloading, and the case needs follow-up. Please provide the relevant details.",Shipment_Delay,Shipment_Delay,True
+"The customer reports that the rice bags needs another quality inspection and quality control should review it, and the case needs follow-up. Please advise on the next action.",Rice_Quality,Rice_Quality,True
+The account manager reports that a repeat buyer wants to know which rice grades are available and sales should prepare a reply. Please update the case record.,Order_Inquiry,Order_Inquiry,True
+The latest message says a retailer placing a bulk order wants to know which rice grades are available and sales should prepare a reply. Please investigate and report back.,Order_Inquiry,Order_Inquiry,True
+"Please note that the export consignment has not arrived on schedule and we need to inform the importer today, and the case needs follow-up. We need a clear response for the customer.",Shipment_Delay,Shipment_Delay,True
+"Please note that the vessel carrying our rice has been delayed before the contract delivery deadline, and the case needs follow-up. Please advise on the next action.",Shipment_Delay,Shipment_Delay,True
+Ticket update: the rice consignment paperwork is missing the exporter signature so please check the latest version; we should resolve this before the next dispatch.,Export_Documentation,Export_Documentation,True
+"Please note that the commercial invoice has not been issued yet and the buyer needs a signed copy, and the case needs follow-up. Kindly review and respond.",Export_Documentation,Export_Documentation,True
+A new support ticket says the 1121 basmati consignment has a higher moisture level than agreed before the next container is packed. We should resolve this before the next dispatch.,Rice_Quality,Rice_Quality,True
+The customer reports that the sales team wants to know which rice grades are available and the team should record the inquiry. Please update the case record.,Order_Inquiry,Order_Inquiry,True
+The buyer has informed us that the 1121 basmati consignment shows signs of damaged packaging for batch RB-17. We need a clear response for the customer.,Rice_Quality,Rice_Quality,True
+The buyer has informed us that a new buyer wants the available packaging sizes with the requested specifications included. Please update the case record.,Order_Inquiry,Order_Inquiry,True
+Ticket update: our export invoice does not match the invoice total so please verify the remittance advice; we should resolve this before the next dispatch.,Payment_Issue,Payment_Issue,True
+The customer service log notes that the shipment inspection has inconsistent grain length before we issue the final packing list. We need a clear response for the customer.,Rice_Quality,Rice_Quality,True
+"The customer service log notes that a retailer placing a bulk order asked about bulk order discounts so please confirm stock availability, and the case needs follow-up. Kindly review and respond.",Order_Inquiry,Order_Inquiry,True
+Kindly investigate whether the container has not been loaded onto the vessel so please share the tracking update. Please share an accurate update.,Shipment_Delay,Shipment_Delay,True
+"Our export desk needs help: the bill of lading has a spelling mismatch in the buyer's name so please confirm who will update it, and the case needs follow-up. Please share an accurate update.",Export_Documentation,Export_Documentation,True
+"We need an update because the outstanding amount shows an unexpected bank fee against invoice RE-204, and the case needs follow-up. Please provide the relevant details.",Payment_Issue,Payment_Issue,True
+Please review this case: the order shipment is held up because of a shipping schedule change and the warehouse team needs to plan unloading. Kindly review and respond.,Shipment_Delay,Shipment_Delay,True
+We received a note that the invoice settlement has not reached our account so please verify the remittance advice. Please advise on the next action.,Payment_Issue,Payment_Issue,True
+The latest rice batch needs another quality inspection so please arrange a retained sample check. Please provide the relevant details.,Rice_Quality,Rice_Quality,True
+Ticket update: the certificate of origin needs verification before submission before the shipment can be cleared; we need a clear response for the customer.,Export_Documentation,Export_Documentation,True
+"The customer service log notes that the customer payment has not reached our account and the buyer says it was sent yesterday, and the case needs follow-up. Please investigate and report back.",Payment_Issue,Payment_Issue,True
+Ticket update: the bill of lading is missing the exporter signature against reference EX-108; please investigate and report back.,Export_Documentation,Export_Documentation,True
+"For the current consignment, our cargo has not been loaded onto the vessel and the buyer needs an updated ETA. Kindly review and respond.",Shipment_Delay,Shipment_Delay,True
